@@ -12,7 +12,7 @@
 theme: glassmorphism
 
 # HTML <html lang> attribute
-lang: "en"
+lang: "fr"
 
 # Force a color scheme regardless of the visitor's system appearance:
 #   auto  — follow OS (default; the page auto-switches between light/dark)
@@ -83,7 +83,7 @@ links:
 socials:
   - social:
       icon: "fa-brands fa-facebook"
-      url: "https://www.faceboom.com/murmuredore/"
+      url: "https://www.facebook.com/murmuredore/"
       title: "Facebook"
       alt: "Page Facebook Murmure doré"
       target: "_blank"
@@ -97,8 +97,7 @@ socials:
 # -----------------------------------------------------------------------------
 # Footer (uses CountdownPlugin)
 # -----------------------------------------------------------------------------
-footer: >
-    -
+footer: ""
 
 # Footer copyright message
 # Linkyee is a 100% free, open-source project—feel free to modify the copyright message as you like. :)
