@@ -70,7 +70,7 @@ links:
       title: "Visiter la e-boutique Murmure doré"
       target: "_blank"
   - link:
-      icon: "fa-solid fa-envelope-heart"
+      icon: "fa-solid fa-paper-plane"
       text: "La newsletter dorée"
       url: "https://newsletter.murmuredore.fr"
       alt: "Inscription à la newsletter Murmure doré"
